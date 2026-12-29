@@ -136,21 +136,22 @@ No total is ever stored. Cash, profit and stock on any day are worked out again 
 ## How it's built
 
 ```mermaid
-flowchart TB
+flowchart LR
     subgraph devices["On the computer and on the phone"]
+        direction TB
         app["index.html<br/>screens and money rules"]
         queue["Queue of changes<br/>kept on the device"]
         app --> queue
     end
     subgraph server["On the shop's computer or on a host"]
+        direction TB
         api["servidor.py<br/>Python standard library only"]
         db[("SQLite")]
         copies["The last 20 backups"]
         api --> db
         db -.-> copies
     end
-    queue -->|"one change at a time"| api
-    api -->|"tells when something changed"| app
+    devices <-->|"one change at a time<br/>and a notice when something changed"| server
 ```
 
 The whole app is in [`index.html`](index.html): the styles, the screens, the rules and even the font, which is [Barlow](https://github.com/jpt/barlow). Opened on its own, it keeps the data in the browser. Opened through the server, it uses the database on the computer, the same one the phone uses.

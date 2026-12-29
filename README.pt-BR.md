@@ -136,21 +136,22 @@ Nenhum total fica guardado. O caixa, o lucro e o estoque de qualquer dia são ca
 ## Como é feito
 
 ```mermaid
-flowchart TB
+flowchart LR
     subgraph aparelhos["No computador e no celular"]
+        direction TB
         app["index.html<br/>telas e regras de dinheiro"]
         fila["Fila de mudanças<br/>guardada no aparelho"]
         app --> fila
     end
     subgraph servidor["No computador da loja ou numa hospedagem"]
+        direction TB
         api["servidor.py<br/>só a biblioteca padrão do Python"]
         db[("SQLite")]
         copias["Os 20 últimos backups"]
         api --> db
         db -.-> copias
     end
-    fila -->|"uma mudança por vez"| api
-    api -->|"avisa quando algo mudou"| app
+    aparelhos <-->|"uma mudança por vez<br/>e aviso quando algo mudou"| servidor
 ```
 
 O app inteiro está no [`index.html`](index.html): o estilo, as telas, as regras e até a fonte, que é a [Barlow](https://github.com/jpt/barlow). Aberto sozinho, ele guarda os dados no navegador. Aberto pelo servidor, ele usa o banco do computador, que é o mesmo do celular.
