@@ -1,0 +1,32 @@
+﻿StokBriK - versão local para Windows 11
+=======================================
+
+COMO USAR
+1. Extraia esta pasta para um lugar fixo, por exemplo:
+   C:\StokBriK  ou  Documentos\StokBriK
+   (não rode de dentro do .zip)
+2. Dê dois cliques em "Criar atalho na Area de Trabalho.bat".
+   Isso cria o atalho StokBriK, com o ícone da marca, na Área de Trabalho
+   e no Menu Iniciar. Dá para fixar na barra de tarefas (botão direito > Fixar).
+3. Abra pelo atalho. O StokBriK abre numa janela própria do Microsoft Edge,
+   sem barra de endereço.
+   Se preferir não criar atalho, use "Abrir StokBriK.bat".
+
+ONDE FICAM OS DADOS
+- Tudo fica salvo só neste computador, dentro do Edge.
+- Não precisa de internet nem de conta (sem internet, só a fonte muda).
+- Não mova nem renomeie a pasta depois de começar a usar: o Edge guarda
+  os dados ligados ao caminho da pasta. Se precisar mudar, faça um Backup
+  antes e use Restaurar backup depois.
+- Limpar os "dados de navegação / cookies" do Edge apaga os registros.
+  Faça Backup com frequência (menu lateral > Backup dos dados; o arquivo
+  vai para a pasta Downloads).
+
+LEVAR DADOS PARA OUTRO COMPUTADOR
+- Backup dos dados em um e Restaurar backup no outro.
+
+AVISO DO WINDOWS
+- Ao abrir um .bat baixado da internet, o Windows pode mostrar
+  "O Windows protegeu o computador". Clique em "Mais informações" >
+  "Executar assim mesmo". Os .bat só abrem o Edge e criam o atalho;
+  você pode abri-los no Bloco de Notas para conferir.

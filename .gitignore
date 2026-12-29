@@ -1,0 +1,22 @@
+# capturas dos testes
+tests/screens/
+__pycache__/
+*.pyc
+
+# pacotes gerados
+dist/
+*.zip
+
+# backups de dados reais do app (nunca versionar)
+stokbrik-backup-*.json
+
+# configurações desta máquina
+.claude/
+.env
+.env.*
+
+# dados locais (banco, backups, perfil do navegador)
+dados/
+*.db
+*.db-wal
+*.db-shm
