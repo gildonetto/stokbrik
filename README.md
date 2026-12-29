@@ -160,7 +160,7 @@ The whole app is in [`index.html`](index.html): the styles, the screens, the rul
 | -------------------- | --------------------------------------------------------------------------------------------------- |
 | [`scripts`](scripts) | The server, the accounts, the [QR code generator](scripts/qr.py) and the Windows commands           |
 | [`tests`](tests)     | The 23 test scripts                                                                                 |
-| [`deploy`](deploy)   | The Dockerfile, the daily backup and the move of the database to a host                             |
+| [`deploy`](deploy)   | The Dockerfile, the backup script and the one that moves the database to a host                     |
 | [`windows`](windows) | The shortcut and icon for the `.zip` package that [a script](scripts/empacotar-windows.ps1) puts together |
 | [`exemplo`](exemplo) | The invented shop from the images                                                                   |
 

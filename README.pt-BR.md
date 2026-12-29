@@ -160,7 +160,7 @@ O app inteiro está no [`index.html`](index.html): o estilo, as telas, as regras
 | -------------------- | ------------------------------------------------------------------------------------------ |
 | [`scripts`](scripts) | O servidor, as contas, o [gerador de QR Code](scripts/qr.py) e os comandos do Windows      |
 | [`tests`](tests)     | Os 23 scripts de teste                                                                     |
-| [`deploy`](deploy)   | O Dockerfile, o backup diário e a mudança do banco para a hospedagem                       |
+| [`deploy`](deploy)   | O Dockerfile, o script de backup e o que leva o banco para a hospedagem                    |
 | [`windows`](windows) | O atalho e o ícone do pacote que o [script](scripts/empacotar-windows.ps1) monta em `.zip` |
 | [`exemplo`](exemplo) | A loja inventada das imagens                                                               |
 
