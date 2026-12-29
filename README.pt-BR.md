@@ -136,9 +136,9 @@ Nenhum total fica guardado. O caixa, o lucro e o estoque de qualquer dia são ca
 ## Como é feito
 
 ```mermaid
-flowchart LR
+flowchart TB
     subgraph aparelhos["No computador e no celular"]
-        direction TB
+        direction LR
         app["index.html<br/>telas e regras de dinheiro"]
         fila["Fila de mudanças<br/>guardada no aparelho"]
         app --> fila
@@ -149,7 +149,7 @@ flowchart LR
         db[("SQLite")]
         copias["Os 20 últimos backups"]
         api --> db
-        db -.-> copias
+        api -.-> copias
     end
     aparelhos <-->|"uma mudança por vez<br/>e aviso quando algo mudou"| servidor
 ```

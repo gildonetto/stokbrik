@@ -136,9 +136,9 @@ No total is ever stored. Cash, profit and stock on any day are worked out again 
 ## How it's built
 
 ```mermaid
-flowchart LR
+flowchart TB
     subgraph devices["On the computer and on the phone"]
-        direction TB
+        direction LR
         app["index.html<br/>screens and money rules"]
         queue["Queue of changes<br/>kept on the device"]
         app --> queue
@@ -149,7 +149,7 @@ flowchart LR
         db[("SQLite")]
         copies["The last 20 backups"]
         api --> db
-        db -.-> copies
+        api -.-> copies
     end
     devices <-->|"one change at a time<br/>and a notice when something changed"| server
 ```
